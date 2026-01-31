@@ -1,0 +1,95 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+
+# --------------------
+# Virtual envs
+# --------------------
+venv/
+.env/
+
+# --------------------
+# Logs
+# --------------------
+*.log
+triton.log
+
+# --------------------
+# Inputs / Outputs / Runtime Data
+# --------------------
+inputs/
+outputs/
+preprocessed_data/
+core/inputs/
+core/outputs/
+
+# --------------------
+# Uploaded / temp files
+# --------------------
+temp_uploads/
+inputs/temp_uploads/
+
+# --------------------
+# Models / Weights / Large binaries
+# --------------------
+# Ignore heavy model binaries but keep Triton model code
+models/**/diffusion_pytorch_model*.safetensors
+models/**/*.onnx
+models/**/model.fp16.safetensors
+models/**/model.safetensors
+
+weights/
+loras/*.safetensors
+ip_adapter/*.bin
+
+# --------------------
+# HuggingFace / Diffusers cache
+# --------------------
+.cache/
+huggingface/
+~/.cache/
+~/.huggingface/
+
+# --------------------
+# ONNX / InsightFace models
+# --------------------
+**/*.onnx
+
+# --------------------
+# Images
+# --------------------
+*.png
+*.jpg
+*.jpeg
+
+# --------------------
+# Numpy artifacts
+# --------------------
+*.npy
+
+# --------------------
+# Docker junk
+# --------------------
+*.tar
+
+# --------------------
+# OS
+# --------------------
+.DS_Store
+Thumbs.db
+
+# --------------------
+# Keep config but ignore compiled
+# --------------------
+config/__pycache__/
+core/__pycache__/
+utils/__pycache__/
+ip_adapter/__pycache__/
+

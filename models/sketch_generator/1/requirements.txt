@@ -1,0 +1,6 @@
+# Model-specific only (NO core deps here)
+facenet-pytorch==2.6.0
+insightface==0.7.3
+controlnet-aux==0.0.7
+peft==0.5.0
+
